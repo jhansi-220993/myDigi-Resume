@@ -1,0 +1,54 @@
+body {
+    font-family: Arial;
+    background: #f5f7fa;
+}
+
+/* Header */
+.header {
+    background: #0d5c91;
+    color: white;
+    padding: 20px;
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+}
+
+/* Sidebar */
+.sidebar {
+    background: #e9ecef;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.sidebar h4 {
+    color: #0d5c91;
+    margin-top: 20px;
+}
+
+/* Content */
+.content {
+    padding: 30px;
+}
+
+.content h3 {
+    color: #0d5c91;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+}
+
+/* Cards */
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* Carousel */
+.carousel img {
+    height: 300px;
+    object-fit: cover;
+}
